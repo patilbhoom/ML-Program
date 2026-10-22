@@ -18,8 +18,8 @@ def read_file(filename):
 
 
 def run_command(command):
-    """Run a command; security improvements will follow."""
-    subprocess.call(command, shell=True)
+    """Run a command without invoking a shell."""
+    subprocess.run(command, check=True, shell=False)
 
 
 if __name__ == "__main__":
